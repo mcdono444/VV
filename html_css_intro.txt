@@ -1,0 +1,20 @@
+Chunk 1 - Introdução  
+Explica que HTML e CSS são documentos programáveis usados na criação de páginas web, interpretados pelo navegador para exibir conteúdo amigável.
+
+Chunk 2 - Público alvo  
+O livro é destinado a estudantes de programação web e pessoas interessadas em criar ou manter páginas web.
+
+Chunk 3 - Por que aprender HTML  
+HTML é amplamente usado em quase todas as páginas atuais, substituiu o Flash e não há tecnologia que o substitua.
+
+Chunk 4 - Por que aprender CSS  
+CSS dá vida às páginas, adicionando cores, estilos e transformando páginas simples em obras de arte.
+
+Chunk 5 - Série de livros  
+Parte de uma série prática para criar sites profissionais, incluindo guias de Javascript, PHP, Android e publicação de sites.
+
+Chunk 6 - Sobre o autor  
+Wallace Fragoso, desenvolvedor web e mobile, professor e fundador do DevAcademy, com mais de 10 anos de experiência.
+
+Chunk 7 - O que é HTML  
+Definição da Wikipédia: HTML é uma linguagem de marcação de hipertexto, usada para estruturar páginas web com tags.

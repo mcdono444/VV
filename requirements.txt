@@ -1,0 +1,15 @@
+fastapi==0.109.0
+uvicorn==0.27.0
+python-multipart==0.0.6
+pydantic==2.5.3
+sentence-transformers==2.2.2
+numpy==1.24.3
+torch==2.1.2
+transformers==4.36.2
+PyMuPDF==1.23.8
+pytesseract==0.3.10
+Pillow==10.1.0
+firebase-admin==6.2.0
+python-dotenv==1.0.0
+huggingface-hub==0.20.0
+bitsandbytes==0.41.3
